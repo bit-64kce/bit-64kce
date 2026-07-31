@@ -1,16 +1,15 @@
-## Hi there 👋
+### 👋 Hi, I'm Kelechi
 
-<!--
-**bit-64kce/bit-64kce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Backend Engineer** at heart — I build with **TypeScript**, i also work with Frontend frameworks such as **React** and **Angular**.
 
-Here are some ideas to get you started:
+**Linux geek** — living in the terminal, always tweaking my setup.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I use **Python** to build dev and CLI tools that make everyone's lives a little easier.
+
+🌱 I contribute to **open source** including **express-rate-limit** in my free time such as  — always down to collaborate and learn something new.
+
+💬 Always up for a good conversation about backend architecture, tooling, or your favorite Linux distro.
+
+---
+
+📫 **Reach me:** nkcee@protonmail.com
