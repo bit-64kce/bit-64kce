@@ -4,7 +4,7 @@
 
 **Linux geek** — living in the terminal, always tweaking my setup.
 
-I use **Python** to build dev and CLI tools that make everyone's lives a little easier.
+I use **Go** to build dev and CLI tools that make everyone's lives a little easier.
 
 🌱 I contribute to **open source** including **express-rate-limit** in my free time such as  — always down to collaborate and learn something new.
 
