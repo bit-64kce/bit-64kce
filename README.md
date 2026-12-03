@@ -1,6 +1,6 @@
 ### 👋 Hi, I'm Kelechi
 
-**Backend Engineer** at heart — I build with **TypeScript** and **Go**, i also work with Frontend frameworks such as **React** and **Angular**.
+**Backend Engineer** at heart — I build with **TypeScript** and **Go**, designing scalable APIs and distributed systems with **RabbitMQ**, **Kafka**, **Docker**, and **AWS**.
 
 **Linux geek** — living in the terminal, always tweaking my setup.
 
